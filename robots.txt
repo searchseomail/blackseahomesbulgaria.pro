@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blackseahomesbulgaria.pro/sitemap.txt
